@@ -1312,7 +1312,7 @@ export default function Home() {
 
             <div className="relative min-h-[500px] overflow-hidden rounded-3xl bg-[#082451] shadow-2xl">
               <Image
-                src="/trans.png"
+                src="/trans.jpg"
                 alt="Ledvent Schools and Transport"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -1761,9 +1761,8 @@ export default function Home() {
         <div className="border-t border-white/10 bg-black/10">
           <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 px-6 py-6 text-center md:flex-row lg:px-8">
             <p className="text-xs text-slate-400">
-              © {new Date().getFullYear()} Ledvent Schools
-              & Transport. All rights reserved.
-            </p>
+  © 2026 Ledvent Schools & Transport. All rights reserved.
+</p>
 
             <div className="flex flex-wrap items-center justify-center gap-2 text-xs">
               <span className="text-slate-400">
